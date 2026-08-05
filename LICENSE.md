@@ -1,14 +1,14 @@
-\# Licensing
+# Licensing
 
 
 
 This repository is a derivative of the public LM Studio Hub plugin
 
-\[`altra/email`](https://lmstudio.ai/altra/email).
+[`altra/email`](https://lmstudio.ai/altra/email).
 
 
 
-\## Upstream-derived material
+## Upstream-derived material
 
 
 
@@ -30,7 +30,7 @@ upstream author's code under the MIT License.
 
 
 
-\## Original contributions
+## Original contributions
 
 
 
