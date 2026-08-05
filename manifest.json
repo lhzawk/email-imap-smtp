@@ -1,7 +1,7 @@
 {
     "type":  "plugin",
     "runner":  "node",
-    "owner":  "YOUR_LM_STUDIO_HUB_USERNAME",
+    "owner":  "alexmetinala",
     "name":  "email-imap-smtp",
     "tags":  [
                  "lmstudio",
