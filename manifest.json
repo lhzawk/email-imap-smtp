@@ -3,6 +3,7 @@
   "runner": "node",
   "owner": "alexmetinala",
   "name": "email-imap-smtp",
+  "revision": 2,
   "tags": [
     "lmstudio",
     "lmstudio-plugin",
@@ -12,6 +13,5 @@
     "inbox",
     "privacy",
     "tool-use"
-  ],
-  "revision": 1
+  ]
 }
