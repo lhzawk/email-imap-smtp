@@ -31,3 +31,13 @@ npm run test:integration
 - Treat email-derived text as untrusted data.
 - Avoid claiming provider compatibility without testing the exact authentication method.
 - Update `CHANGELOG.md` for user-visible changes.
+
+## Licensing of contributions
+
+By submitting a contribution to this repository, you represent that you have
+the right to submit it and agree that your original contribution may be
+distributed under the MIT License terms described in `LICENSE.md`.
+
+Do not submit third-party code, documentation, test data, or other material
+unless its origin and license are clearly documented and compatible with this
+project.
