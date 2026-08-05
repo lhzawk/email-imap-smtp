@@ -39,10 +39,8 @@ Copyright (c) 2026 lhzawk
 
 
 Code, tests, documentation, security hardening, and other original material
-
-authored by lhzawk are licensed under the MIT License below, to the extent that
-
-lhzawk owns the applicable copyright.
+authored by lhzawk, together with contributions submitted and accepted under
+the terms of CONTRIBUTING.md, are licensed under the MIT License below.
 
 
 
