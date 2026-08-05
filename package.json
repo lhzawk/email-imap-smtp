@@ -1,0 +1,32 @@
+{
+  "name": "lmstudio-email-imap-smtp",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Hardened LM Studio email plugin for IMAP search/read and optional SMTP send/Trash operations",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "clean": "node scripts/clean.mjs",
+    "build": "npm run clean && tsc",
+    "test": "vitest run",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:watch": "vitest",
+    "check": "npm test && npm run build && npm test"
+  },
+  "dependencies": {
+    "@lmstudio/sdk": "^1.5.0",
+    "imapflow": "^1.0.170",
+    "mailparser": "^3.7.1",
+    "nodemailer": "^6.9.16",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.4.6",
+    "@types/node": "^22.0.0",
+    "@types/nodemailer": "^6.4.17",
+    "typescript": "^5.0.0",
+    "vitest": "^4.1.7"
+  }
+}

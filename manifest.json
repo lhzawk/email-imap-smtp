@@ -1,0 +1,16 @@
+{
+    "type":  "plugin",
+    "runner":  "node",
+    "owner":  "YOUR_LM_STUDIO_HUB_USERNAME",
+    "name":  "email-imap-smtp",
+    "tags":  [
+                 "lmstudio",
+                 "lmstudio-plugin",
+                 "email",
+                 "imap",
+                 "smtp",
+                 "inbox",
+                 "privacy",
+                 "tool-use"
+             ]
+}

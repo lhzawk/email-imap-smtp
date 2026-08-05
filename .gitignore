@@ -1,0 +1,19 @@
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
+coverage/
+Thumbs.db
+
+# TypeScript build output is generated at the repository root for LM Studio.
+/accounts.js
+/config.js
+/dateParser.js
+/imap.js
+/index.js
+/promptPreprocessor.js
+/searchCriteria.js
+/smtp.js
+/toolsProvider.js
+/__tests__/
