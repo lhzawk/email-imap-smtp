@@ -1,16 +1,17 @@
 {
-    "type":  "plugin",
-    "runner":  "node",
-    "owner":  "alexmetinala",
-    "name":  "email-imap-smtp",
-    "tags":  [
-                 "lmstudio",
-                 "lmstudio-plugin",
-                 "email",
-                 "imap",
-                 "smtp",
-                 "inbox",
-                 "privacy",
-                 "tool-use"
-             ]
+  "type": "plugin",
+  "runner": "node",
+  "owner": "alexmetinala",
+  "name": "email-imap-smtp",
+  "tags": [
+    "lmstudio",
+    "lmstudio-plugin",
+    "email",
+    "imap",
+    "smtp",
+    "inbox",
+    "privacy",
+    "tool-use"
+  ],
+  "revision": 1
 }
