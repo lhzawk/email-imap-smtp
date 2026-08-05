@@ -154,4 +154,11 @@ See [`RELEASE.md`](RELEASE.md) for the full checklist.
 
 ## Attribution and licensing
 
-This is a derivative of the public LM Studio Hub artifact `altra/email`. See [`NOTICE.md`](NOTICE.md). The upstream artifact does not include a conventional standalone open-source license file, so this fork does not relabel the upstream code as MIT, Apache-2.0, or another OSI license.
+This repository contains upstream-derived material from the public LM Studio
+Hub artifact `altra/email` and original contributions by lhzawk.
+
+The original contributions are available under the MIT License. The
+upstream-derived material remains subject to the LM Studio Hub Public Content
+license. See [`LICENSE.md`](LICENSE.md) and [`NOTICE.md`](NOTICE.md) for details.
+
+
