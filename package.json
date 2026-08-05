@@ -11,21 +11,21 @@
     "clean": "node scripts/clean.mjs",
     "build": "npm run clean && tsc",
     "test": "vitest run",
-    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:integration": "vitest run --config vitest.integration.config.mts",
     "test:watch": "vitest",
     "check": "npm test && npm run build && npm test"
   },
   "dependencies": {
     "@lmstudio/sdk": "^1.5.0",
-    "imapflow": "^1.0.170",
-    "mailparser": "^3.7.1",
-    "nodemailer": "^6.9.16",
+    "imapflow": "^1.6.5",
+    "mailparser": "^3.9.14",
+    "nodemailer": "^9.0.4",
     "zod": "^3.23.8"
   },
   "devDependencies": {
     "@types/mailparser": "^3.4.6",
     "@types/node": "^22.0.0",
-    "@types/nodemailer": "^6.4.17",
+    "@types/nodemailer": "^8.0.1",
     "typescript": "^5.0.0",
     "vitest": "^4.1.7"
   }
